@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "moosecraft",
+	"version": "${version}",
+	"name": "Moosecraft",
+	"description": "This mod brings MOOSE and their ecosystem to Minecraft, adding the titular mob and its behaviors to the game. Observe, interact with, and learn about moose as you discover them in the wild. Learn about their diet, behavior, environment, and life cycle naturally through the Minecraft world.\n\nCreated for BIOL1000 Final Project",
+	"authors": [
+		"Tobin"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/moosecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tobin.moosecraft.Moosecraft"
+		],
+		"fabric-datagen": [
+			"net.tobin.moosecraft.MoosecraftDataGenerator"
+		],
+      "client": [
+         "net.tobin.moosecraft.MoosecraftClient"
+      ]
+    },
+	"mixins": [
+		"moosecraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
