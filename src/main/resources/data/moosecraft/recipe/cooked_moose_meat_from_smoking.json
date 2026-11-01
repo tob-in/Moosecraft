@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": "moosecraft:raw_moose_meat",
+  "result": {
+    "id": "moosecraft:cooked_moose_meat"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "moosecraft:item/moose_hide"
+    }
+}
