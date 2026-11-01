@@ -3,7 +3,9 @@
   "category": "misc",
   "group": "leather",
   "ingredients": [
-    "moosecraft:moose_hide"
+    {
+        "item": "moosecraft:moose_hide"
+    }
   ],
   "result": {
     "count": 2,

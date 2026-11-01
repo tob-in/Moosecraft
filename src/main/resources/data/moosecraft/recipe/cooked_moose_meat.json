@@ -3,7 +3,10 @@
   "category": "food",
   "cookingtime": 200,
   "experience": 0.35,
-  "ingredient": "moosecraft:raw_moose_meat",
+  "group": "cooked_moose_meat",
+  "ingredient": {
+    "item": "moosecraft:raw_moose_meat"
+  },
   "result": {
     "id": "moosecraft:cooked_moose_meat"
   }

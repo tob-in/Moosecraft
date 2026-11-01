@@ -3,7 +3,8 @@
 	"package": "net.tobin.moosecraft.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "WolfEntityMixin",
+      "WolfBegGoalMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
