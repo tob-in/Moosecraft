@@ -2,7 +2,10 @@ package net.tobin.moosecraft;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.tobin.moosecraft.block.ModBlocks;
+import net.tobin.moosecraft.entity.custom.ModEntities;
+import net.tobin.moosecraft.entity.custom.MooseEntity;
 import net.tobin.moosecraft.item.ModItemGroups;
 import net.tobin.moosecraft.item.ModItems;
 import net.tobin.moosecraft.world.gen.ModWorldGeneration;
@@ -23,5 +26,9 @@ public class Moosecraft implements ModInitializer {
         ModBlocks.registerModBlocks();
 
         ModWorldGeneration.generateModWorldGeneration();
+
+        ModEntities.registerModEntities();
+
+        FabricDefaultAttributeRegistry.register(ModEntities.MOOSE, MooseEntity.createMooseAttributes());
     }
 }

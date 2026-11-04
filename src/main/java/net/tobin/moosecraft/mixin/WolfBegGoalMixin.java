@@ -10,6 +10,9 @@ import net.tobin.moosecraft.util.ModTags;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
+/**
+ * Mixin that makes wolves beg for any item in the wolf_tameable tag instead of just bones.
+ */
 @Mixin(WolfBegGoal.class)
     public class WolfBegGoalMixin {
 
@@ -20,7 +23,7 @@ import org.spongepowered.asm.mixin.injection.At;
                         target = "Lnet/minecraft/item/ItemStack;isOf(Lnet/minecraft/item/Item;)Z"
                 )
         )
-        private boolean moosemod$useTameableTag(
+        private boolean moosecraft$useTameableTag(
                 ItemStack stack,
                 Item item,
                 Operation<Boolean> original

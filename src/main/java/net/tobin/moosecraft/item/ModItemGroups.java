@@ -16,6 +16,7 @@ public class ModItemGroups {
             FabricItemGroup.builder().displayName(Text.translatable("itemGroup.moosecraft"))
                     .icon(() -> new ItemStack(ModItems.ANTLER))
                     .entries((context, entries) -> {
+                        entries.add(ModItems.MOOSE_SPAWN_EGG);
                         entries.add(ModItems.ANTLER);
                         entries.add(ModItems.MOOSE_HIDE);
                         entries.add(ModItems.RAW_MOOSE_MEAT);

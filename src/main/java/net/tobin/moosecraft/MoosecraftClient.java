@@ -3,6 +3,8 @@ package net.tobin.moosecraft;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.block.ComposterBlock;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.render.RenderLayer;
@@ -10,11 +12,18 @@ import net.minecraft.item.Items;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.tobin.moosecraft.block.ModBlocks;
+import net.tobin.moosecraft.entity.client.ModEntityModelLayers;
+import net.tobin.moosecraft.entity.client.MooseModel;
+import net.tobin.moosecraft.entity.client.MooseRenderer;
+import net.tobin.moosecraft.entity.custom.ModEntities;
 import net.tobin.moosecraft.item.ModItems;
 
 public class MoosecraftClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+
+        EntityModelLayerRegistry.registerModelLayer(ModEntityModelLayers.MOOSE, MooseModel::getTexturedModelData);
+        EntityRendererRegistry.register(ModEntities.MOOSE, MooseRenderer::new);
 
         //clover cutout and compostability
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CLOVER, RenderLayer.getCutout());

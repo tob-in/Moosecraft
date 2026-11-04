@@ -1,7 +1,11 @@
 {
-  "itemGroup.moosecraft": "MooseCraft",
+  "itemGroup.moosecraft": "Moosecraft",
+
+  "entity.moosecraft.moose": "Moose",
 
   "block.moosecraft.clover": "Clover",
+
+  "item.moosecraft.moose_spawn_egg": "Moose Spawn Egg",
 
   "item.moosecraft.antler": "Antler",
   "item.moosecraft.moose_hide": "Moose Hide",
