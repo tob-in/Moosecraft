@@ -81,10 +81,20 @@ public class MooseModel extends SinglePartEntityModel<MooseEntity> {
         this.getPart().traverse().forEach(ModelPart::resetTransform);
         this.setHeadAngles(netHeadYaw, headPitch);
 
+        float headScale = entity.isBaby() ? 1.2F : 1.0F;
+        this.skull.xScale = headScale;
+        this.skull.yScale = headScale;
+        this.skull.zScale = headScale;
+
         this.animateMovement(MooseAnimations.WALK, limbSwing, limbSwingAmount, 2f, 2.5f);
         this.updateAnimation(entity.idleAnimationState, MooseAnimations.IDLE, ageInTicks, 1f);
+        this.updateAnimation(entity.lowerHeadAnimationState, MooseAnimations.LOWER_HEAD, ageInTicks, 1f);
         this.updateAnimation(entity.chargeAnimationState, MooseAnimations.CHARGE, ageInTicks, 1f);
         this.updateAnimation(entity.buckAnimationState, MooseAnimations.BUCK, ageInTicks, 1f);
+        this.updateAnimation(entity.eatAnimationState, MooseAnimations.EAT, ageInTicks, 1f);
+        this.updateAnimation(entity.shedAntlersAnimationState, MooseAnimations.SHED_ANTLERS, ageInTicks, 1f);
+
+        this.antlers.visible = entity.hasAntlers() && !entity.isBaby() && !entity.isShedAntlersAnimationFinished();
     }
 
     private void setHeadAngles(float headYaw, float headPitch) {
@@ -105,4 +115,5 @@ public class MooseModel extends SinglePartEntityModel<MooseEntity> {
     public ModelPart getPart() {
         return moose;
     }
+
 }

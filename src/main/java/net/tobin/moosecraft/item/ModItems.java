@@ -10,7 +10,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.tobin.moosecraft.Moosecraft;
 import net.tobin.moosecraft.block.ModBlocks;
-import net.tobin.moosecraft.entity.custom.ModEntities;
+import net.tobin.moosecraft.entity.ModEntities;
 
 
 public class ModItems {

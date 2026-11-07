@@ -15,7 +15,7 @@ import net.tobin.moosecraft.block.ModBlocks;
 import net.tobin.moosecraft.entity.client.ModEntityModelLayers;
 import net.tobin.moosecraft.entity.client.MooseModel;
 import net.tobin.moosecraft.entity.client.MooseRenderer;
-import net.tobin.moosecraft.entity.custom.ModEntities;
+import net.tobin.moosecraft.entity.ModEntities;
 import net.tobin.moosecraft.item.ModItems;
 
 public class MoosecraftClient implements ClientModInitializer {

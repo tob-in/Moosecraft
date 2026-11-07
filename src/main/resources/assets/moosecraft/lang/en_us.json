@@ -104,12 +104,25 @@
   "tooltip.moosecraft.lily_pad.extended.1": "Moose are strong swimmers and",
   "tooltip.moosecraft.lily_pad.extended.2": "frequently feed on aquatic vegetation.",
   "tooltip.moosecraft.lily_pad.extended.3": "Lily pads and other aquatic plants",
-  "tooltip.moosecraft.lily_pad.extended.4": "provide carbohydrates, minerals,",
+  "tooltip.moosecraft.lily_pad.extended.4": "provide carbohydrates, sodium,",
   "tooltip.moosecraft.lily_pad.extended.5": "and other nutrients.",
   "tooltip.moosecraft.lily_pad.extended.6": "Feeding underwater allows moose",
   "tooltip.moosecraft.lily_pad.extended.7": "to access vegetation that many",
   "tooltip.moosecraft.lily_pad.extended.8": "land-dwelling herbivores cannot",
   "tooltip.moosecraft.lily_pad.extended.9": "easily reach.",
 
-  "tooltip.moosecraft.hold_shift": "Hold SHIFT for more information"
+  "tooltip.moosecraft.hold_shift": "Hold SHIFT for more information",
+
+  "sounds.moosecraft.moose_ambient": "Moose grunts",
+  "sounds.moosecraft.moose_step": "Moose steps",
+  "sounds.moosecraft.moose_step_through_snow": "Moose steps",
+  "sounds.moosecraft.moose_hurt": "Moose hurts",
+  "sounds.moosecraft.moose_buck": "Moose bucks",
+  "sounds.moosecraft.moose_death": "Moose dies",
+  "sounds.moosecraft.moose_shed_antlers": "Moose sheds antlers",
+  "sounds.moosecraft.moose_grow_antlers": "Antlers grow",
+  "sounds.moosecraft.moose_shear": "Shears cut",
+  "sounds.moosecraft.baby_moose_ambient": "Baby moose whines",
+  "sounds.moosecraft.baby_moose_hurt": "Baby moose hurts",
+  "sounds.moosecraft.baby_moose_death": "Baby moose dies"
 }

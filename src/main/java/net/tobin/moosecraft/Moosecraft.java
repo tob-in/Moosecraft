@@ -4,10 +4,13 @@ import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.tobin.moosecraft.block.ModBlocks;
-import net.tobin.moosecraft.entity.custom.ModEntities;
+import net.tobin.moosecraft.entity.ModEntities;
 import net.tobin.moosecraft.entity.custom.MooseEntity;
 import net.tobin.moosecraft.item.ModItemGroups;
 import net.tobin.moosecraft.item.ModItems;
+import net.tobin.moosecraft.loot.condition.MooseHasAntlersCondition;
+import net.tobin.moosecraft.sound.ModSounds;
+import net.tobin.moosecraft.world.gen.ModEntitySpawns;
 import net.tobin.moosecraft.world.gen.ModWorldGeneration;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -28,6 +31,12 @@ public class Moosecraft implements ModInitializer {
         ModWorldGeneration.generateModWorldGeneration();
 
         ModEntities.registerModEntities();
+
+        MooseHasAntlersCondition.register();
+
+        ModSounds.registerSounds();
+
+        ModEntitySpawns.addSpawns();
 
         FabricDefaultAttributeRegistry.register(ModEntities.MOOSE, MooseEntity.createMooseAttributes());
     }

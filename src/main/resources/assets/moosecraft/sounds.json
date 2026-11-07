@@ -1,0 +1,50 @@
+{
+  "moose_ambient": {
+    "subtitle": "sounds.moosecraft.moose_ambient",
+    "sounds": ["moosecraft:moose_ambient"]
+  },
+  "moose_step": {
+    "subtitle": "sounds.moosecraft.moose_step",
+    "sounds": ["moosecraft:moose_step"]
+  },
+  "moose_step_through_snow": {
+    "subtitle": "sounds.moosecraft.moose_step_through_snow",
+    "sounds": ["moosecraft:moose_step_through_snow"]
+  },
+  "moose_hurt": {
+    "subtitle": "sounds.moosecraft.moose_hurt",
+    "sounds": ["moosecraft:moose_hurt"]
+  },
+  "moose_buck": {
+    "subtitle": "sounds.moosecraft.moose_buck",
+    "sounds": ["moosecraft:moose_buck"]
+  },
+  "moose_death": {
+    "subtitle": "sounds.moosecraft.moose_death",
+    "sounds": ["moosecraft:moose_death"]
+  },
+  "moose_shed_antlers": {
+    "subtitle": "sounds.moosecraft.moose_shed_antlers",
+    "sounds": ["moosecraft:moose_shed_antlers"]
+  },
+  "moose_grow_antlers": {
+    "subtitle": "sounds.moosecraft.moose_grow_antlers",
+    "sounds": ["moosecraft:moose_grow_antlers"]
+  },
+  "moose_shear": {
+    "subtitle": "sounds.moosecraft.moose_shear",
+    "sounds": ["moosecraft:moose_shear"]
+  },
+  "baby_moose_ambient": {
+    "subtitle": "sounds.moosecraft.baby_moose_ambient",
+    "sounds": ["moosecraft:baby_moose_ambient"]
+  },
+  "baby_moose_hurt": {
+    "subtitle": "sounds.moosecraft.baby_moose_hurt",
+    "sounds": ["moosecraft:baby_moose_hurt"]
+  },
+  "baby_moose_death": {
+    "subtitle": "sounds.moosecraft.baby_moose_death",
+    "sounds": ["moosecraft:baby_moose_death"]
+  }
+}

@@ -5,7 +5,9 @@
 	"mixins": [
       "WolfEntityMixin",
       "WolfBegGoalMixin",
-      "PowderSnowBlockMixin"
+      "PowderSnowBlockMixin",
+      "MooseLeavesCollisionMixin",
+      "MooseLeavesPathfindingMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -101,6 +101,11 @@
         {
           "type": "minecraft:item",
           "name": "moosecraft:antler",
+          "conditions": [
+            {
+              "condition": "moosecraft:moose_has_antlers"
+            }
+          ],
           "functions": [
             {
               "function": "minecraft:set_count",
