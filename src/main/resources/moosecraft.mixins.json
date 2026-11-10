@@ -6,6 +6,8 @@
       "WolfEntityMixin",
       "WolfBegGoalMixin",
       "PowderSnowBlockMixin",
+      "SweetBerryBushDamageMixin",
+      "SweetBerryBushPathfindingMixin",
       "MooseLeavesCollisionMixin",
       "MooseLeavesPathfindingMixin"
 	],

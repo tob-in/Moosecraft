@@ -33,10 +33,9 @@ public class MooseRenderer extends MobEntityRenderer<MooseEntity, MooseModel> {
     }
 
     @Override
-    public void render(MooseEntity livingEntity, float f, float g, MatrixStack matrixStack,
-                       VertexConsumerProvider vertexConsumerProvider, int i) {
-        if(livingEntity.isBaby()) {
-            matrixStack.scale(0.6f, 0.6f, 0.6f);
+    public void render(MooseEntity livingEntity, float f, float g, MatrixStack matrixStack, VertexConsumerProvider vertexConsumerProvider, int i) {
+        if (livingEntity.isBaby()) {
+            matrixStack.scale(0.55f, 0.55f, 0.55f);
         }
 
         super.render(livingEntity, f, g, matrixStack, vertexConsumerProvider, i);

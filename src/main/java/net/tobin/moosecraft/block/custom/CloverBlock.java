@@ -32,6 +32,8 @@ public class CloverBlock extends PlantBlock implements Fertilizable {
         return Block.createCuboidShape(0, 0, 0, 16, 2, 16);
     }
 
+    // clover can always be fertilized and grown because it can drop itself as an item
+    // if there are no valid positions
     @Override
     public boolean isFertilizable(WorldView world, BlockPos pos, BlockState state) {
         return true;
@@ -42,6 +44,13 @@ public class CloverBlock extends PlantBlock implements Fertilizable {
         return true;
     }
 
+    /**
+     * Grows block to a new adjacent position if possible, otherwise drops itself as an item.
+     *
+     * Can grow to any adjacent air block with dirt below.
+     * Plus or minus one block vertically.
+     * If no valid positions are found, the block will drop itself as an item.
+     */
     @Override
     public void grow(ServerWorld world, Random random, BlockPos pos, BlockState state) {
         List<BlockPos> validPositions = new ArrayList<>();

@@ -8,6 +8,7 @@ import net.minecraft.util.Identifier;
 
 public class ModSounds {
 
+    //TODO: Implement sounds
     public static final SoundEvent MOOSE_AMBIENT = registerSoundEvent("moose_ambient");
     public static final SoundEvent MOOSE_STEP = registerSoundEvent("moose_step");
     public static final SoundEvent MOOSE_STEP_THROUGH_SNOW = registerSoundEvent("moose_step_through_snow");

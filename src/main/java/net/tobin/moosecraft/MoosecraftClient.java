@@ -22,6 +22,7 @@ public class MoosecraftClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
 
+        //moose model
         EntityModelLayerRegistry.registerModelLayer(ModEntityModelLayers.MOOSE, MooseModel::getTexturedModelData);
         EntityRendererRegistry.register(ModEntities.MOOSE, MooseRenderer::new);
 
@@ -31,7 +32,6 @@ public class MoosecraftClient implements ClientModInitializer {
 
         //tooltips for items
         ItemTooltipCallback.EVENT.register((stack, context, type, lines) -> {
-
             if (stack.isOf(ModItems.ANTLER)) {
                 if (Screen.hasShiftDown()) {
                     lines.add(Text.translatable("item.moosecraft.antler.tooltip.extended.1").formatted(Formatting.GRAY));

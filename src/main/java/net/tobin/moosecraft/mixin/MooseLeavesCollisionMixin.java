@@ -15,6 +15,12 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+/**
+ * Mixin that removes collision of overhead leaves for moose.
+ *
+ * Leaves must be 2+ blocks above the moose's feet
+ * and have two blocks underneath of non-collision blocks
+ */
 @Mixin(AbstractBlock.class)
 public class MooseLeavesCollisionMixin {
 

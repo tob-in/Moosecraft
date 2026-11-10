@@ -11,6 +11,9 @@ import net.minecraft.util.Identifier;
 import net.tobin.moosecraft.Moosecraft;
 import net.tobin.moosecraft.entity.custom.MooseEntity;
 
+/**
+ * Loot condition that checks if a moose has antlers.
+ */
 public record MooseHasAntlersCondition() implements LootCondition {
 
     public static final MapCodec<MooseHasAntlersCondition> CODEC =

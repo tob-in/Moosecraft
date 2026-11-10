@@ -11,6 +11,9 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+/**
+ * Mixin that allows moose to pathfind through overhead leaves.
+ */
 @Mixin(LandPathNodeMaker.class)
 public class MooseLeavesPathfindingMixin {
 

@@ -98,17 +98,12 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
     @Override
     public float getScaleFactor() {
-        return this.isBaby() ? 0.9F : super.getScaleFactor();
-    }
-
-    @Override
-    public boolean canFreeze() {
-        return false;
+        return this.isBaby() ? 0.7F : super.getScaleFactor();
     }
 
     @Override
     public float getTargetingMargin() {
-        return 0.3F;
+        return this.isBaby() ? -0.09375F : .3F;
     }
 
     @Override
@@ -298,7 +293,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
                 this.warningAnimationProgress = MathHelper.clamp(this.warningAnimationProgress - 1.0F, 0.0F, 6.0F);
             }
 
-            boolean charging = this.dataTracker.get(CHARGING);
+            boolean charging = !this.isBaby() && this.dataTracker.get(CHARGING);
             if (this.buckAnimationTicks > 0) {
                 this.lowerHeadAnimationState.stop();
                 this.chargeAnimationState.stop();
@@ -415,7 +410,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
     }
 
     private void setChargeAnimation(boolean charging) {
-        this.dataTracker.set(CHARGING, charging);
+        this.dataTracker.set(CHARGING, charging && !this.isBaby());
     }
 
     @Override
@@ -455,9 +450,10 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
         this.targetSelector.add(1, new MooseEntity.MooseRevengeGoal());
         this.targetSelector.add(2, new MooseEntity.ProtectBabiesGoal());
-        this.targetSelector.add(3, new ActiveTargetGoal<>(this, PlayerEntity.class, 10, true, false, this::shouldAngerAt));
+        this.targetSelector.add(3, new ActiveTargetGoal<>(this, PlayerEntity.class, 10, true, false,
+                player -> !MooseEntity.this.isBaby() && MooseEntity.this.shouldAngerAt(player)));
         this.targetSelector.add(4, new ActiveTargetGoal<>(this, WolfEntity.class, 10, true, true,
-                wolf -> wolf instanceof WolfEntity wolfEntity && !wolfEntity.isTamed()) {
+                wolf -> !MooseEntity.this.isBaby() && wolf instanceof WolfEntity wolfEntity && !wolfEntity.isTamed()) {
             @Override
             protected double getFollowRange() {
                 return 6.0;
@@ -673,6 +669,16 @@ public class MooseEntity extends AnimalEntity implements Angerable {
     class AttackGoal extends MeleeAttackGoal {
         public AttackGoal() {
             super(MooseEntity.this, 1.50, true);
+        }
+
+        @Override
+        public boolean canStart() {
+            return !MooseEntity.this.isBaby() && super.canStart();
+        }
+
+        @Override
+        public boolean shouldContinue() {
+            return !MooseEntity.this.isBaby() && super.shouldContinue();
         }
 
         @Override

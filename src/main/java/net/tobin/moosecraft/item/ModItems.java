@@ -12,11 +12,10 @@ import net.tobin.moosecraft.Moosecraft;
 import net.tobin.moosecraft.block.ModBlocks;
 import net.tobin.moosecraft.entity.ModEntities;
 
-
 public class ModItems {
 
-    public static final Item MOOSE_SPAWN_EGG = registerItem("moose_spawn_egg",
-            new SpawnEggItem(ModEntities.MOOSE, 0x3a302b, 0xffecd1, new Item.Settings()));
+    //mod items
+    public static final Item MOOSE_SPAWN_EGG = registerItem("moose_spawn_egg", new SpawnEggItem(ModEntities.MOOSE, 0x3a302b, 0xffecd1, new Item.Settings()));
 
     //moose drops
     public static final Item ANTLER = registerItem("antler", new Item(new Item.Settings()));
@@ -24,11 +23,12 @@ public class ModItems {
     public static final Item RAW_MOOSE_MEAT = registerItem("raw_moose_meat", new Item(new Item.Settings().food(ModFoodComponent.RAW_MOOSE_MEAT)));
     public static final Item COOKED_MOOSE_MEAT = registerItem("cooked_moose_meat", new Item(new Item.Settings().food(ModFoodComponent.COOKED_MOOSE_MEAT)));
 
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(Moosecraft.MOD_ID, name), item);
     }
 
-    //item groups
+    //add to item groups
     private static void customNatural(FabricItemGroupEntries entries) {
         entries.add(ModBlocks.CLOVER);
     }
@@ -43,6 +43,7 @@ public class ModItems {
     private static void customSpawnEggs(FabricItemGroupEntries entries) {
         entries.add(MOOSE_SPAWN_EGG);
     }
+
 
     public static void registerModItems() {
         System.out.println("Registering Mod Items for " + Moosecraft.MOD_ID);

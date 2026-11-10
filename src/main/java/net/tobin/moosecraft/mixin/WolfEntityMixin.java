@@ -24,7 +24,7 @@ import java.util.function.Predicate;
 @Mixin(WolfEntity.class)
 public class WolfEntityMixin {
 
-//wolves tamed with wolf_tameable tag
+    //wolves tamed with wolf_tameable tag
     @WrapOperation(
         method = "interactMob",
         at = @At(

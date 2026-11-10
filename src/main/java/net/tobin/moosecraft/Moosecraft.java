@@ -3,6 +3,9 @@ package net.tobin.moosecraft;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
+import net.fabricmc.fabric.api.registry.FabricBrewingRecipeRegistryBuilder;
+import net.minecraft.item.Item;
+import net.minecraft.potion.Potions;
 import net.tobin.moosecraft.block.ModBlocks;
 import net.tobin.moosecraft.entity.ModEntities;
 import net.tobin.moosecraft.entity.custom.MooseEntity;
@@ -23,6 +26,7 @@ public class Moosecraft implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Hello Fabric world!");
+
         ModItemGroups.registerModItemGroups();
 
         ModItems.registerModItems();
@@ -31,13 +35,16 @@ public class Moosecraft implements ModInitializer {
         ModWorldGeneration.generateModWorldGeneration();
 
         ModEntities.registerModEntities();
+        ModEntitySpawns.addSpawns();
 
         MooseHasAntlersCondition.register();
 
         ModSounds.registerSounds();
 
-        ModEntitySpawns.addSpawns();
-
         FabricDefaultAttributeRegistry.register(ModEntities.MOOSE, MooseEntity.createMooseAttributes());
+
+        FabricBrewingRecipeRegistryBuilder.BUILD.register(builder -> {
+            builder.registerPotionRecipe(Potions.AWKWARD, Item.fromBlock(ModBlocks.CLOVER), Potions.LUCK);
+        });
     }
 }
