@@ -16,8 +16,6 @@ public class ModItems {
 
     //mod items
     public static final Item MOOSE_SPAWN_EGG = registerItem("moose_spawn_egg", new SpawnEggItem(ModEntities.MOOSE, 0x3a302b, 0xffecd1, new Item.Settings()));
-
-    //moose drops
     public static final Item ANTLER = registerItem("antler", new Item(new Item.Settings()));
     public static final Item MOOSE_HIDE = registerItem("moose_hide", new Item(new Item.Settings()));
     public static final Item RAW_MOOSE_MEAT = registerItem("raw_moose_meat", new Item(new Item.Settings().food(ModFoodComponent.RAW_MOOSE_MEAT)));
