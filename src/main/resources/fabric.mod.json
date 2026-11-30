@@ -3,7 +3,7 @@
 	"id": "moosecraft",
 	"version": "${version}",
 	"name": "Moosecraft",
-	"description": "This mod brings MOOSE and their ecosystem to Minecraft, adding the titular mob and its behaviors to the game. Observe, interact with, and learn about moose as you discover them in the wild. Learn about their diet, behavior, environment, and life cycle naturally through the Minecraft world.",
+	"description": "This mod brings MOOSE and their ecosystem to Minecraft. Learn about their diet, behavior, environment, and life cycle as you encounter them throughout your Minecraft world.",
 	"authors": [
 		"Tobin"
 	],
@@ -16,9 +16,6 @@
 	"entrypoints": {
 		"main": [
 			"net.tobin.moosecraft.Moosecraft"
-		],
-		"fabric-datagen": [
-			"net.tobin.moosecraft.MoosecraftDataGenerator"
 		],
       "client": [
          "net.tobin.moosecraft.MoosecraftClient"

@@ -12,6 +12,9 @@
   "item.moosecraft.raw_moose_meat": "Raw Moose Meat",
   "item.moosecraft.cooked_moose_meat": "Cooked Moose Meat",
 
+  "tag.item.moosecraft.food": "Moose Food",
+  "tag.item.moosecraft.wolf_tameable": "Can Tame Wolves",
+
   "item.moosecraft.antler.tooltip": "Bony growth shed and regrown by moose",
   "item.moosecraft.moose_hide.tooltip": "Protects moose from harsh environments",
   "item.moosecraft.raw_moose_meat.tooltip": "Eaten by wolves",
@@ -117,8 +120,10 @@
   "sounds.moosecraft.moose_step": "Moose steps",
   "sounds.moosecraft.moose_step_through_snow": "Moose steps",
   "sounds.moosecraft.moose_hurt": "Moose hurts",
+  "sounds.moosecraft.moose_angry": "Moose angry",
   "sounds.moosecraft.moose_buck": "Moose bucks",
   "sounds.moosecraft.moose_death": "Moose dies",
+  "sounds.moosecraft.moose_eat": "Moose eats",
   "sounds.moosecraft.moose_shed_antlers": "Moose sheds antlers",
   "sounds.moosecraft.moose_grow_antlers": "Antlers grow",
   "sounds.moosecraft.moose_shear": "Shears cut",

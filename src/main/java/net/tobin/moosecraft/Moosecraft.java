@@ -4,7 +4,6 @@ import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.registry.FabricBrewingRecipeRegistryBuilder;
-import net.minecraft.item.Item;
 import net.minecraft.potion.Potions;
 import net.tobin.moosecraft.block.ModBlocks;
 import net.tobin.moosecraft.entity.ModEntities;
@@ -43,8 +42,6 @@ public class Moosecraft implements ModInitializer {
 
         FabricDefaultAttributeRegistry.register(ModEntities.MOOSE, MooseEntity.createMooseAttributes());
 
-        FabricBrewingRecipeRegistryBuilder.BUILD.register(builder -> {
-            builder.registerPotionRecipe(Potions.AWKWARD, Item.fromBlock(ModBlocks.CLOVER), Potions.LUCK);
-        });
+        FabricBrewingRecipeRegistryBuilder.BUILD.register(builder -> builder.registerPotionRecipe(Potions.AWKWARD, ModBlocks.CLOVER.asItem(), Potions.LUCK));
     }
 }

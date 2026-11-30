@@ -1,19 +1,28 @@
 {
   "moose_ambient": {
     "subtitle": "sounds.moosecraft.moose_ambient",
-    "sounds": ["moosecraft:moose_ambient"]
+    "sounds": ["moosecraft:moose_ambient", "moosecraft:moose_ambient2"]
   },
   "moose_step": {
     "subtitle": "sounds.moosecraft.moose_step",
-    "sounds": ["moosecraft:moose_step"]
+    "sounds": ["moosecraft:moose_step", "moosecraft:moose_step2", "moosecraft:moose_step3"]
   },
   "moose_step_through_snow": {
     "subtitle": "sounds.moosecraft.moose_step_through_snow",
-    "sounds": ["moosecraft:moose_step_through_snow"]
+    "sounds": [
+      "moosecraft:moose_step_through_snow",
+      "moosecraft:moose_step_through_snow2",
+      "moosecraft:moose_step_through_snow3",
+      "moosecraft:moose_step_through_snow4"
+    ]
   },
   "moose_hurt": {
     "subtitle": "sounds.moosecraft.moose_hurt",
-    "sounds": ["moosecraft:moose_hurt"]
+    "sounds": ["moosecraft:moose_hurt", "moosecraft:moose_hurt2", "moosecraft:moose_hurt3"]
+  },
+  "moose_angry": {
+    "subtitle": "sounds.moosecraft.moose_angry",
+    "sounds": ["moosecraft:moose_angry"]
   },
   "moose_buck": {
     "subtitle": "sounds.moosecraft.moose_buck",
@@ -21,11 +30,15 @@
   },
   "moose_death": {
     "subtitle": "sounds.moosecraft.moose_death",
-    "sounds": ["moosecraft:moose_death"]
+    "sounds": ["moosecraft:moose_death", "moosecraft:moose_death2"]
+  },
+  "moose_eat": {
+    "subtitle": "sounds.moosecraft.moose_eat",
+    "sounds": ["moosecraft:moose_eat", "moosecraft:moose_eat2", "moosecraft:moose_eat3"]
   },
   "moose_shed_antlers": {
     "subtitle": "sounds.moosecraft.moose_shed_antlers",
-    "sounds": ["moosecraft:moose_shed_antlers"]
+    "sounds": ["moosecraft:moose_shed_antlers", "moosecraft:moose_shed_antlers2"]
   },
   "moose_grow_antlers": {
     "subtitle": "sounds.moosecraft.moose_grow_antlers",
@@ -37,14 +50,24 @@
   },
   "baby_moose_ambient": {
     "subtitle": "sounds.moosecraft.baby_moose_ambient",
-    "sounds": ["moosecraft:baby_moose_ambient"]
+    "sounds": [
+      { "name": "moosecraft:moose_ambient", "pitch": 1.25 },
+      { "name": "moosecraft:moose_ambient2", "pitch": 1.25 }
+    ]
   },
   "baby_moose_hurt": {
     "subtitle": "sounds.moosecraft.baby_moose_hurt",
-    "sounds": ["moosecraft:baby_moose_hurt"]
+    "sounds": [
+      { "name": "moosecraft:moose_hurt", "pitch": 1.25 },
+      { "name": "moosecraft:moose_hurt2", "pitch": 1.25 },
+      { "name": "moosecraft:moose_hurt3", "pitch": 1.25 }
+    ]
   },
   "baby_moose_death": {
     "subtitle": "sounds.moosecraft.baby_moose_death",
-    "sounds": ["moosecraft:baby_moose_death"]
+    "sounds": [
+      { "name": "moosecraft:moose_death", "pitch": 1.25 },
+      { "name": "moosecraft:moose_death2", "pitch": 1.25 }
+    ]
   }
 }

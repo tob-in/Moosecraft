@@ -1,5 +1,6 @@
 package net.tobin.moosecraft.entity.custom;
 
+import net.minecraft.block.Blocks;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.LeavesBlock;
 import net.minecraft.entity.*;
@@ -25,7 +26,6 @@ import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.registry.tag.DamageTypeTags;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundEvent;
-import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.*;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
@@ -48,6 +48,7 @@ import java.util.UUID;
 public class MooseEntity extends AnimalEntity implements Angerable {
 
     //variables
+
     private static final TrackedData<Integer> DATA_ID_TYPE_VARIANT = DataTracker.registerData(MooseEntity.class, TrackedDataHandlerRegistry.INTEGER);
     private static final TrackedData<Boolean> WARNING = DataTracker.registerData(MooseEntity.class, TrackedDataHandlerRegistry.BOOLEAN);
     private static final TrackedData<Boolean> CHARGING = DataTracker.registerData(MooseEntity.class, TrackedDataHandlerRegistry.BOOLEAN);
@@ -103,6 +104,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //constructor & initialization
+
     public MooseEntity(EntityType<? extends AnimalEntity> entityType, World world) {
         super(entityType, world);
     }
@@ -238,6 +240,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //ai
+
     @Override
     protected void initGoals() {
         this.goalSelector.add(0, new SwimGoal(this));
@@ -336,6 +339,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
                 BlockPos cloverPos = getCloverPos();
                 if (cloverPos != null
                         && MooseEntity.this.getWorld().getGameRules().getBoolean(GameRules.DO_MOB_GRIEFING)) {
+                    MooseEntity.this.playSound(ModSounds.MOOSE_EAT, 1.0F, 1.0F);
                     MooseEntity.this.getWorld().breakBlock(cloverPos, false, MooseEntity.this);
                 }
             }
@@ -361,7 +365,9 @@ public class MooseEntity extends AnimalEntity implements Angerable {
         }
     }
 
+
     //aggro
+
     class AttackGoal extends MeleeAttackGoal {
         public AttackGoal() {
             super(MooseEntity.this, 1.50, true);
@@ -524,7 +530,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
     protected void playWarningSound() {
         if (this.warningSoundCooldown <= 0) {
-            this.playSound(SoundEvents.BLOCK_BELL_USE, 0.15F, 1.0F);
+            this.playSound(ModSounds.MOOSE_ANGRY, 0.15F, 1.0F);
             this.warningSoundCooldown = 40;
         }
     }
@@ -557,6 +563,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //animation
+
     @Override
     public void tick() {
         super.tick();
@@ -670,6 +677,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //antler cycle
+
     public boolean hasAntlers() {
         return this.dataTracker.get(HAS_ANTLERS);
     }
@@ -739,6 +747,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //breeding
+
     @Override
     public boolean isBreedingItem(ItemStack stack) {
         return stack.isIn(ModTags.Items.MOOSE_FOOD);
@@ -814,9 +823,10 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //sound
+
     @Override
     protected void playStepSound(BlockPos pos, BlockState state) {
-        SoundEvent sound = state.isIn(BlockTags.SNOW)
+        SoundEvent sound = state.isIn(BlockTags.SNOW) || state.isOf(Blocks.POWDER_SNOW)
                 ? ModSounds.MOOSE_STEP_THROUGH_SNOW
                 : ModSounds.MOOSE_STEP;
         this.playSound(sound, 0.15F, 1.0F);
@@ -842,6 +852,7 @@ public class MooseEntity extends AnimalEntity implements Angerable {
 
 
     //nbt
+
     @Override
     public void readCustomDataFromNbt(NbtCompound nbt) {
         super.readCustomDataFromNbt(nbt);
