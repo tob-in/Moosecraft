@@ -686,6 +686,24 @@ public class MooseEntity extends AnimalEntity implements Angerable {
         this.dataTracker.set(HAS_ANTLERS, hasAntlers);
     }
 
+    public boolean toggleAntlersForDebug() {
+        if (this.isBaby()) {
+            return false;
+        }
+
+        if (this.hasAntlers()) {
+            this.getWorld().sendEntityStatus(this, SHED_ANTLERS_ANIMATION_STATUS);
+            this.antlerSheddingTicks = SHED_ANTLERS_ANIMATION_TICKS;
+            return true;
+        }
+
+        this.antlerSheddingTicks = -1;
+        this.setHasAntlers(true);
+        this.resetAntlerCycle();
+        this.playSound(ModSounds.MOOSE_GROW_ANTLERS, 1.0F, 1.0F);
+        return false;
+    }
+
     private void tickAntlerCycle() {
         if (this.isBaby()) {
             this.antlerCycleTicks = 0;

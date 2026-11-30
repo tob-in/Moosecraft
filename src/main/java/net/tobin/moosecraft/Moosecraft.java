@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRe
 import net.fabricmc.fabric.api.registry.FabricBrewingRecipeRegistryBuilder;
 import net.minecraft.potion.Potions;
 import net.tobin.moosecraft.block.ModBlocks;
+import net.tobin.moosecraft.command.ModCommands;
 import net.tobin.moosecraft.entity.ModEntities;
 import net.tobin.moosecraft.entity.custom.MooseEntity;
 import net.tobin.moosecraft.item.ModItemGroups;
@@ -37,6 +38,7 @@ public class Moosecraft implements ModInitializer {
         ModEntitySpawns.addSpawns();
 
         MooseHasAntlersCondition.register();
+        ModCommands.registerModCommands();
 
         ModSounds.registerSounds();
 
