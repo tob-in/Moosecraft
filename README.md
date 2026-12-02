@@ -7,6 +7,10 @@ Encounter moose roaming the tundras and snowy wilderness of Minecraft, either al
 
 Moose drop moose meat, which serves as a food source similar to beef, and moose hide, which can be processed into leather, providing a source of leather in taigas. Antlers, which can be found naturally, collected after a successful hunt, or delicately harvested with shears, serve as an alternative to bone and can be crafted into bone meal or used to tame wolves.
 
+## Dependencies
+- [Fabric 1.21](https://fabricmc.net/use/installer/)
+- [Fabric API v0.102.0+1.21](https://modrinth.com/mod/fabric-api/version/0.102.0+1.21)
+
 ## License
 
 This mod is licensed under MPL-2.0
